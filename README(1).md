@@ -97,4 +97,4 @@ No coverage tool (e.g. JaCoCo) was run against this suite, so no coverage percen
 
 ## Author
 
-Akhi — CS 320: Software Testing and Automation
+Raheem Payton— CS 320: Software Testing and Automation
